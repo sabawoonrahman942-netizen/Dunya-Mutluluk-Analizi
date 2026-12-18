@@ -16,16 +16,18 @@ Kırklareli Üniversitesi Yazılım Mühendisliği bölümü Python Programlama 
 
 [Proje raporu (Word)](report/Dunya_Mutluluk_Proje_Raporu_Teslim_Guncel.docx)
 
+[Veri seti (CSV)](data/World-happiness-report.csv) · [Veri seti hakkında](data/README.md)
+
 ## Çalıştırma
 
 1. İlgili notebook'u Google Colab'da açın.
-2. Ders kapsamında verilen `World-happiness-report.csv` dosyasını Colab'ın Dosyalar paneline yükleyin. Dosya yolu `/content/World-happiness-report.csv` olmalıdır.
+2. Depodaki [`data/World-happiness-report.csv`](data/World-happiness-report.csv) dosyasını indirin ve Colab'ın Dosyalar paneline yükleyin. Dosya yolu `/content/World-happiness-report.csv` olmalıdır.
 3. Çalışma zamanı > Tümünü çalıştır seçeneğini kullanın.
 
 Gerekli kütüphaneler: Pandas, NumPy, Matplotlib, Seaborn. Bağımlılıklar `requirements.txt` dosyasında listelenmiştir.
 
 ## Veri kaynağı
 
-Ders kapsamında sağlanan CSV, [World Happiness Report 2015, Bölüm 2, Şekil 2.2](https://files.worldhappiness.report/WHR15.pdf#page=16) ile eşleşen ülke sıralamalarını içerir. Veriler 2012–2014 dönemini kapsar. Orijinal CSV bu depoya eklenmemiştir; çalıştırmak için yetkili kopyanızı kullanın.
+Ders kapsamında sağlanan CSV, [World Happiness Report 2015, Bölüm 2, Şekil 2.2](https://files.worldhappiness.report/WHR15.pdf#page=16) ile eşleşen ülke sıralamalarını içerir. Veriler 2012–2014 dönemini kapsar. Veri seti bu deponun `data/World-happiness-report.csv` dosyasında yer almaktadır.
 
 **Not:** Bu depo eğitim amaçlıdır ve raporda öğrenci bilgileri bulunmaktadır. Depoyu herkesle paylaşmadan önce kişisel bilgileri ve veri paylaşım izinlerini kontrol edin.
