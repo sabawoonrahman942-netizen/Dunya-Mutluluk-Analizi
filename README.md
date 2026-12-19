@@ -31,3 +31,13 @@ Gerekli kütüphaneler: Pandas, NumPy, Matplotlib, Seaborn. Bağımlılıklar `r
 Ders kapsamında sağlanan CSV, [World Happiness Report 2015, Bölüm 2, Şekil 2.2](https://files.worldhappiness.report/WHR15.pdf#page=16) ile eşleşen ülke sıralamalarını içerir. Veriler 2012–2014 dönemini kapsar. Veri seti bu deponun `data/World-happiness-report.csv` dosyasında yer almaktadır.
 
 **Not:** Bu depo eğitim amaçlıdır ve raporda öğrenci bilgileri bulunmaktadır. Depoyu herkesle paylaşmadan önce kişisel bilgileri ve veri paylaşım izinlerini kontrol edin.
+
+## Grafik çeşitliliği
+
+Her üye 10 analiz ve 5 farklı türde grafik hazırlamıştır.
+
+- Rahman: çubuk, histogram, kutu, saçılım ve pasta grafiği.
+- Azo: sütun, pasta, kutu, saçılım ve histogram.
+- Nour: çubuk, kutu, saçılım, histogram ve ısı haritası.
+
+Grafikler mevcut sorgu sonuçlarına dayanır. Pasta grafiklerinde payda başlıkta belirtilmiştir. Raporun görselleri notebook çıktılarıyla birlikte güncellenmiştir.
